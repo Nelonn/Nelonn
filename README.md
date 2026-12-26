@@ -6,9 +6,11 @@
 ## Projects
 
 - [OpenMedia](https://github.com/Nelonn/OpenMedia) (C++)
-- [ProxySwarm](https://github.com/Nelonn/ProxySwarm) (Golang + Rust)
-- [Bengal](https://github.com/Nelonn/bengal) (Rust)
+- [regfx](https://github.com/Nelonn/regfx) (C++)
+- [liteway](https://github.com/Nelonn/liteway) (Rust)
+- [unideps](https://github.com/Nelonn/unideps) (Rust)
 - [gitdeps](https://github.com/Nelonn/gitdeps) (Golang)
+- [ProxySwarm](https://github.com/Nelonn/ProxySwarm) (Golang + Rust)
 - [knotdeviceinfo](https://github.com/Nelonn/knotdeviceinfo) (C)
 - [knotdiscovery](https://github.com/Nelonn/knotdiscovery) (C)
 - [ProPack](https://github.com/Nelonn/ProPack) (Java)
